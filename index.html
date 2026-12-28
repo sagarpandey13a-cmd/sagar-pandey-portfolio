@@ -928,6 +928,110 @@ html{scroll-behavior:smooth}
   align-self:start!important;
 }
 </style>
+
+<style id="flip-card-front-upgrade">
+/* Premium editorial front face — visual treatment only; card structure and copy stay intact. */
+#approach .card .front{
+  isolation:isolate;
+  border:1px solid rgba(197,220,131,.48)!important;
+  border-radius:28px;
+  background:
+    radial-gradient(ellipse at 78% 18%,rgba(197,220,131,.25),transparent 34%),
+    radial-gradient(ellipse at 12% 84%,rgba(197,220,131,.12),transparent 38%),
+    linear-gradient(145deg,#20251a 0%,#11150e 48%,#080b08 100%)!important;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.055),inset 0 0 65px rgba(197,220,131,.07),0 24px 70px rgba(0,0,0,.42);
+}
+#approach .card .front::before{
+  content:"";
+  position:absolute;
+  inset:12px;
+  z-index:0;
+  border:1px solid rgba(197,220,131,.2);
+  border-radius:19px;
+  pointer-events:none;
+  background:linear-gradient(135deg,rgba(255,255,255,.045),transparent 28%,transparent 72%,rgba(197,220,131,.045));
+}
+#approach .card .front::after{
+  content:"01  /  THE MINDSET";
+  position:absolute;
+  right:clamp(24px,3vw,38px);
+  bottom:clamp(24px,3vw,38px);
+  z-index:2;
+  color:rgba(197,220,131,.72);
+  font:600 9px/1.2 var(--sans);
+  letter-spacing:.24em;
+  pointer-events:none;
+}
+#approach .card .front .who,
+#approach .card .front .creed,
+#approach .card .front svg{z-index:1}
+#approach .card .front .who{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  font-size:13px;
+  letter-spacing:.2em;
+  color:#f0f1e7;
+}
+#approach .card .front .who span{
+  width:max-content;
+  padding:6px 10px;
+  border:1px solid rgba(197,220,131,.34);
+  border-radius:99px;
+  background:rgba(197,220,131,.08);
+  color:#c5dc83!important;
+  font-size:9px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+}
+#approach .card .front svg{
+  inset:14% 0 auto;
+  width:100%;
+  height:58%;
+  overflow:visible;
+  filter:drop-shadow(0 0 13px rgba(197,220,131,.16));
+}
+#approach .card .front svg circle:nth-child(1){
+  stroke:#c5dc83;stroke-opacity:.9;stroke-width:1.15;
+  transform-origin:145px 160px;
+  animation:frontOrbitA 12s linear infinite;
+}
+#approach .card .front svg circle:nth-child(2){
+  stroke:#d9e7ad;stroke-opacity:.82;stroke-width:1.05;
+  transform-origin:245px 125px;
+  animation:frontOrbitB 16s linear infinite;
+}
+#approach .card .front svg circle:nth-child(3){
+  stroke:#f1efe7;stroke-opacity:.48;stroke-width:.9;
+  transform-origin:235px 205px;
+  animation:frontOrbitC 19s linear infinite;
+}
+#approach .card .front svg circle:nth-child(4){
+  fill:#d7ff63;
+  filter:drop-shadow(0 0 7px #d7ff63);
+  animation:frontCorePulse 2s ease-in-out infinite alternate;
+}
+#approach .card .front .creed{
+  margin:0 0 18px;
+  color:#f4f3e9;
+  font-size:clamp(44px,5.3vw,64px)!important;
+  line-height:.91!important;
+  letter-spacing:-.065em;
+  text-shadow:0 7px 32px rgba(0,0,0,.48);
+}
+#approach .card .front .creed br{display:block}
+@keyframes frontOrbitA{to{transform:rotate(360deg)}}
+@keyframes frontOrbitB{to{transform:rotate(-360deg)}}
+@keyframes frontOrbitC{to{transform:rotate(360deg)}}
+@keyframes frontCorePulse{from{opacity:.55; r:5px}to{opacity:1; r:8px}}
+@media(max-width:700px){
+  #approach .card .front .creed{font-size:clamp(42px,11vw,58px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+  #approach .card .front svg circle{animation:none!important}
+  #approach .card .front svg circle:nth-child(4){animation:none!important}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

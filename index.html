@@ -727,6 +727,22 @@ h1 .hi,.brand::first-letter,.traits strong,.role{color:#c5dc83!important}
 }
 .hero .btn:not(.solid):hover{border-color:#c5dc83!important;background:rgba(197,220,131,.06)!important}
 
+
+
+/* Runtime polish: avoid expensive paint work during scrolling */
+html{scroll-behavior:smooth}
+.reveal{will-change:auto}
+.gate,.port,.inside,.half,.vault,.shutter,.slate,.card,.front,.back{
+ will-change:auto!important;
+}
+@media(hover:hover) and (pointer:fine){
+ .gate:hover .port{transform:translateY(-2px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+
 </style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -765,7 +781,7 @@ h1 .hi,.brand::first-letter,.traits strong,.role{color:#c5dc83!important}
           <div class="arch">
             <picture>
               <source srcset="sagar-pandey.webp" type="image/webp">
-              <img src="sagar-pandey.png" width="1023" height="1537" alt="Sagar Pandey in a black blazer and white shirt" fetchpriority="high">
+              <img src="sagar-pandey.webp" width="1023" height="1537" alt="Sagar Pandey in a black blazer and white shirt" fetchpriority="high" decoding="async">
             </picture>
           </div>
           <svg class="orbit" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">

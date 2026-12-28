@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sagarpandey13a-cmd.github.io/sagar-pandey-portfolio/sitemap.xml
+Sitemap: https://sagarpandey.co.in/sitemap.xml

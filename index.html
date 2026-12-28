@@ -423,6 +423,31 @@ html:not(.js) .port{height:auto;min-height:520px}
 @media (prefers-reduced-motion:reduce){.master .gold{display:none}}
 @media print{.js .reveal{opacity:1;transform:none}}
 </style>
+<style id="v3-neon">
+/* V3: chromatic cinematic lighting */
+:root{--lime:#c6ff00;--cyan:#00e5ff;--pink:#ff3cac;--violet:#9b5cff;--orange:#ff7a18}
+body{background:#080812}
+.hero{background:radial-gradient(ellipse at 82% 28%,#6320a83d,transparent 48%),radial-gradient(ellipse at 58% 80%,#00e5ff22,transparent 42%),#080812;overflow:hidden}
+.hero::before{background:radial-gradient(ellipse at center,#ff3cac33,#9b5cff22 35%,transparent 68%);width:85%;height:100%;right:-10%;top:0}
+.hero::after{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 45%,#00e5ff0b 60%,transparent 75%),repeating-linear-gradient(90deg,transparent 0 79px,#9b5cff0b 80px);mask-image:linear-gradient(90deg,transparent,#000)}
+.hero h1{background:linear-gradient(110deg,#fff 15%,#e3d4ff 48%,#00e5ff 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .hi{color:#ff3cac;text-shadow:0 0 25px #ff3cac66}
+.hero .arch{border:2px solid #9b5cff;box-shadow:0 0 12px #9b5cffaa,0 0 55px #9b5cff77,30px 25px 90px #00e5ff44,-20px -20px 80px #ff3cac44}
+.hero .frame{border:1px solid #00e5ff99;box-shadow:0 0 35px #00e5ff33}
+.hero .orbit ellipse{stroke:#00e5ff;stroke-width:1.5;filter:drop-shadow(0 0 4px #00e5ff)}
+.hero .status::before{background:#c6ff00;box-shadow:0 0 14px #c6ff00}
+.hero .btn.solid,.contact .btn.solid{background:linear-gradient(110deg,#c6ff00,#00e5ff);color:#080812;border-color:transparent;box-shadow:0 0 22px #00e5ff33}
+.hero .btn:not(.solid){border-color:#9b5cff;color:#fff}
+.g1{--door:#00e5ff}.g2{--door:#9b5cff}.g3{--door:#ff3cac}.g4{--door:#ff7a18}
+.gate .cover{filter:drop-shadow(0 0 12px color-mix(in srgb,var(--door),transparent 55%))}
+.gate .port{border-color:var(--door)}
+.gate .toggle{color:var(--door)}
+#about{background:radial-gradient(ellipse at 10% 20%,#9b5cff19,transparent 45%)}
+#experience{background:radial-gradient(ellipse at 85% 50%,#00e5ff13,transparent 50%)}
+#approach .card-scene{filter:drop-shadow(0 0 20px #9b5cff55)}
+.contact{background:radial-gradient(ellipse at 50% 90%,#9b5cff33,transparent 60%),#080812}
+@media(prefers-reduced-motion:reduce){.hero::after{display:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

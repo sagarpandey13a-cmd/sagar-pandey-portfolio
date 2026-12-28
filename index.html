@@ -803,10 +803,6 @@ html{scroll-behavior:smooth}
   from{transform:translateZ(50px) rotate(-12deg)}
   to{transform:translateZ(50px) rotate(-12deg)}
 }
-@keyframes portfolioOrbitDot{
-  from{transform:rotate(0deg)}
-  to{transform:rotate(360deg)}
-}
 @keyframes portfolioFramePulse{
   0%,100%{filter:drop-shadow(0 0 0 rgba(200,255,61,0))}
   50%{filter:drop-shadow(0 0 18px rgba(200,255,61,.38))}
@@ -833,12 +829,6 @@ html{scroll-behavior:smooth}
 .hero .orbit{
   animation:portfolioOrbitSpin 19s linear infinite;
   transform-origin:50% 50%;
-  will-change:transform;
-}
-.hero .orbit circle{
-  transform-box:view-box;
-  transform-origin:50px 20px;
-  animation:portfolioOrbitDot 6s linear infinite;
   will-change:transform;
 }
 .hero .frame{
@@ -961,7 +951,9 @@ html{scroll-behavior:smooth}
           </div>
           <svg class="orbit" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">
             <ellipse cx="50" cy="20" rx="49" ry="18"/>
-            <circle cx="96" cy="27.5" r="1.1" fill="#c8ff3d"/>
+            <circle cx="0" cy="0" r="1.5" fill="#c8ff3d">
+              <animateMotion dur="4s" repeatCount="indefinite" rotate="auto" path="M 96 27.5 A 49 18 0 1 1 4 12.5 A 49 18 0 1 1 96 27.5"/>
+            </circle>
           </svg>
         </div>
       </div>

@@ -997,6 +997,120 @@ footer{color:#92948a}
 @media(max-width:850px){#skills .port{height:540px!important}}
 @media(max-width:620px){#skills .gates{grid-template-columns:1fr!important}#skills .port{height:520px!important}}
 
+
+
+/* Signature doors — crafted, tactile, colourful without neon */
+#skills .gates{gap:22px!important}
+#skills .gate{--door-accent:#aebd91;--door-soft:rgba(174,189,145,.16)}
+#skills .g2{--door-accent:#b7abc9;--door-soft:rgba(183,171,201,.16)}
+#skills .g3{--door-accent:#c69d8d;--door-soft:rgba(198,157,141,.16)}
+#skills .g4{--door-accent:#91b2a8;--door-soft:rgba(145,178,168,.16)}
+#skills .port{
+ height:570px!important;border-radius:20px!important;
+ background:linear-gradient(145deg,#20231d 0%,#171a15 58%,#121410 100%)!important;
+ border:1px solid rgba(238,239,228,.19)!important;
+ box-shadow:0 26px 60px -38px rgba(0,0,0,.92),inset 0 1px 0 rgba(255,255,255,.045)!important;
+ transition:transform .45s ease,border-color .4s,box-shadow .4s!important;
+}
+#skills .gate:hover .port{
+ transform:translateY(-4px);
+ border-color:color-mix(in srgb,var(--door-accent) 58%,rgba(238,239,228,.22))!important;
+ box-shadow:0 32px 70px -38px rgba(0,0,0,.9),0 10px 34px -28px var(--door-accent),inset 0 1px 0 rgba(255,255,255,.07)!important;
+}
+#skills .inside{
+ background:
+ radial-gradient(ellipse at 50% 8%,var(--door-soft),transparent 58%),
+ linear-gradient(155deg,#20231d,#171a15 68%,#141611)!important;
+}
+#skills .scene{
+ flex:1!important;min-height:0!important;
+ margin:0 0 12px!important;padding:12px!important;
+ border:1px solid color-mix(in srgb,var(--door-accent) 28%,rgba(238,239,228,.1))!important;
+ border-radius:14px!important;
+ background:linear-gradient(145deg,color-mix(in srgb,var(--door-accent) 9%,#1a1d18),rgba(13,15,12,.55))!important;
+ opacity:1!important;filter:none!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.035),0 12px 28px -22px #000!important;
+}
+#skills .scene svg{filter:none!important}
+#skills .g1 .scene svg path:not(.span){stroke:#aebd91!important;stroke-opacity:.55!important}
+#skills .g1 .scene svg path:first-child{fill:rgba(174,189,145,.19)!important;stroke:#aebd91!important}
+#skills .g1 .scene svg .span{stroke:#c5d5a3!important;stroke-width:5!important;filter:drop-shadow(0 0 4px rgba(197,213,163,.25))}
+#skills .g2 .scene svg g:first-child{stroke:#b7abc9!important;stroke-opacity:.55!important}
+#skills .g2 .scene svg .blip text{fill:#e5dfed!important}
+#skills .g2 .scene svg .blip circle:not(.ping){fill:#e6dfef!important}
+#skills .g3 .scene svg rect{fill:#29221f!important;stroke:#c69d8d!important}
+#skills .g3 .scene svg path:not(.bubble path){fill:#c69d8d!important}
+#skills .g3 .scene svg .bubble path{fill:#b88f80!important}
+#skills .g3 .scene svg .bubble text{fill:#211b18!important}
+#skills .g4 .scene svg>rect:first-child{fill:#1c2a25!important;stroke:#91b2a8!important}
+#skills .g4 .scene svg .clip{filter:saturate(.72)}
+#skills .inside h3{font-size:clamp(23px,2vw,27px)!important;letter-spacing:-.045em!important}
+#skills .inside>p{font-size:14.5px!important;color:#c9cbc1!important;line-height:1.65!important;max-width:58ch}
+#skills .inside li{
+ color:#e0e2d8!important;
+ border-color:color-mix(in srgb,var(--door-accent) 42%,rgba(238,239,228,.14))!important;
+ background:color-mix(in srgb,var(--door-accent) 8%,rgba(255,255,255,.025))!important;
+ padding:6px 11px!important;border-radius:7px!important;font-size:12px!important;
+}
+#skills .plate{
+ left:30px!important;bottom:30px!important;
+ padding:13px 16px 14px!important;
+ border:1px solid rgba(241,241,232,.22)!important;border-left:3px solid var(--door-accent)!important;
+ border-radius:4px 12px 12px 4px!important;
+ background:linear-gradient(105deg,rgba(12,14,11,.82),rgba(12,14,11,.42))!important;
+ backdrop-filter:blur(10px)!important;
+ box-shadow:0 12px 30px -18px #000!important;
+}
+#skills .plate i{font-size:11px!important;letter-spacing:.18em!important;color:var(--door-accent)!important;margin-bottom:7px!important}
+#skills .plate b{font-size:clamp(23px,2.35vw,32px)!important;line-height:1.06!important;text-shadow:none!important;letter-spacing:-.045em!important}
+#skills .toggle{
+ right:20px!important;bottom:22px!important;min-height:44px!important;
+ border-radius:8px!important;padding:0 17px!important;
+ color:#f0f0e8!important;background:rgba(20,23,18,.88)!important;
+ border:1px solid color-mix(in srgb,var(--door-accent) 68%,rgba(240,240,232,.2))!important;
+ box-shadow:0 8px 22px -14px #000,inset 0 1px 0 rgba(255,255,255,.08)!important;
+ backdrop-filter:blur(10px)!important;transition:background .25s,transform .25s!important;
+}
+#skills .toggle:hover{background:color-mix(in srgb,var(--door-accent) 24%,#171a15)!important;transform:translateY(-2px)}
+/* The first door must fully swing open, not remain across the artwork. */
+#skills .gate.open .half.l{transform:rotateY(104deg)!important}
+#skills .gate.open .half.r{transform:rotateY(-104deg)!important}
+#skills .half.l{background:linear-gradient(115deg,#394432 0%,#252d21 55%,#1b2119 100%)!important}
+#skills .half.r{background:linear-gradient(245deg,#3b3944 0%,#292832 55%,#1d1d25 100%)!important}
+#skills .half::before{inset:15px 12px!important;border:1px solid rgba(244,244,235,.2)!important;border-radius:12px!important;box-shadow:inset 0 0 42px rgba(0,0,0,.23),inset 0 1px 0 rgba(255,255,255,.07)!important}
+#skills .half::after{width:7px!important;height:78px!important;background:linear-gradient(90deg,#e4e0d4,#898a7e)!important;border:1px solid rgba(0,0,0,.22)!important;box-shadow:0 4px 12px rgba(0,0,0,.3)!important}
+#skills .half svg{opacity:.96!important;filter:drop-shadow(0 2px 5px rgba(0,0,0,.2))!important}
+#skills .g1 .half svg circle:first-child{stroke:#c0ce9f!important}
+#skills .g1 .half svg circle:nth-child(2){stroke:#aeb6a0!important}
+#skills .g2 .vault{background:linear-gradient(135deg,#373144,#22212a 70%)!important}
+#skills .g2 .disc{box-shadow:0 0 0 9px #211f29,0 0 0 10px rgba(183,171,201,.58),0 24px 40px 8px rgba(0,0,0,.58)!important}
+#skills .g2 .disc svg circle{fill:#d2c7df!important}
+#skills .g2 .disc .wheel path{stroke:#e4dceb!important}
+#skills .g2 .disc .wheel circle{fill:#b7abc9!important}
+#skills .g3 .shutter{background:repeating-linear-gradient(#665046 0 2px,#41352f 2px 22px,#29231f 22px 26px)!important}
+#skills .g3 .shutter::after{background:linear-gradient(#ded3c8,#98877b)!important}
+#skills .g3 .neon{
+ border:1px solid rgba(228,199,182,.7)!important;border-radius:12px!important;
+ color:#f1e5da!important;background:rgba(29,24,21,.88)!important;
+ text-shadow:0 2px 12px rgba(198,157,141,.24)!important;
+ box-shadow:0 10px 30px rgba(0,0,0,.28),inset 0 0 22px rgba(198,157,141,.1)!important;
+ letter-spacing:.02em!important;
+}
+#skills .g4 .slate{background:linear-gradient(150deg,#30433b,#1a2823 70%)!important}
+#skills .g4 .stick{background:repeating-linear-gradient(115deg,#e1e0d6 0 34px,#4d5c53 34px 68px)!important}
+#skills .g4 .rows span{border-color:rgba(225,230,218,.22)!important}
+#skills .master .keys i{border-color:rgba(238,239,228,.22)!important;background:rgba(255,255,255,.035)!important}
+#skills .master .keys i.got{background:#c5d0ad!important;border-color:#c5d0ad!important;box-shadow:0 5px 18px rgba(197,208,173,.2)!important}
+@media(max-width:620px){
+ #skills .port{height:540px!important}
+ #skills .plate{left:18px!important;bottom:25px!important;padding:11px 12px!important}
+ #skills .plate b{font-size:23px!important}
+ #skills .toggle{right:14px!important;bottom:18px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ #skills .port,#skills .half,#skills .vault,#skills .shutter,#skills .slate{transition:none!important}
+}
+
 </style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

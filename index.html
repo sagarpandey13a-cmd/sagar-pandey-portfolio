@@ -712,6 +712,66 @@ body{background:#090a09;color:#eeede6}
  .v3-float{animation:none}
 }
 
+
+/* Calm, readable visual system — restrained accents and accessible contrast */
+:root{--ink:#090a09;--paper:#f1f0e9;--muted:#b2b2a9;--line:rgba(241,240,233,.14);--lime:#c5dc83;--accent:#c5dc83}
+body{background:#090a09;color:var(--paper)}
+/* Remove loud colour wash and excess glow from the hero */
+.hero{background:radial-gradient(ellipse at 78% 42%,rgba(174,187,132,.09),transparent 48%),#090a09!important}
+.hero::before{background:radial-gradient(ellipse at 50% 55%,rgba(174,187,132,.07),transparent 64%)!important}
+.hero::after{opacity:.12!important;background:repeating-linear-gradient(90deg,transparent 0 99px,rgba(220,225,204,.06) 100px),repeating-linear-gradient(0deg,transparent 0 99px,rgba(220,225,204,.045) 100px)!important}
+.v3-halo{background:radial-gradient(ellipse at 50% 48%,rgba(190,205,145,.18),rgba(190,205,145,.035) 48%,transparent 74%)!important;opacity:.34!important;filter:blur(60px)!important}
+.hero .arch{border:1px solid rgba(241,240,233,.18)!important;box-shadow:0 32px 80px -38px rgba(0,0,0,.9)!important}
+.hero .frame{border-color:rgba(197,220,131,.24)!important;box-shadow:none!important}
+.hero .orbit ellipse{stroke:rgba(197,220,131,.38)!important;filter:none!important}
+.hero .orbit circle{fill:#c5dc83!important;filter:none!important}
+.hero .btn.solid,.contact .btn.solid{background:#c5dc83!important;color:#171a10!important;border:1px solid #c5dc83!important;box-shadow:none!important}
+.hero .btn:not(.solid){border-color:rgba(241,240,233,.28)!important;color:var(--paper)!important}
+.v3-kicker{color:#c5dc83!important}
+.hero h1 .v3-name{background:linear-gradient(115deg,#f1f0e9,#d9ddca)!important;-webkit-background-clip:text!important;background-clip:text!important}
+.v3-tag{color:#d7d8ce!important}
+.hero .status::before{background:#c5dc83!important;box-shadow:0 0 0 4px rgba(197,220,131,.12)!important}
+/* Skills: distinct but muted colour identities, no neon outlines or bloom */
+.g1{--door:#a8b98a}.g2{--door:#a99acb}.g3{--door:#c99a87}.g4{--door:#83b9ad}
+.gates{gap:24px}
+.gate .port{background:#111310!important;border:1px solid rgba(235,235,222,.18)!important;box-shadow:0 24px 55px -38px rgba(0,0,0,.9)!important}
+.gate .inside{background:linear-gradient(160deg,rgba(255,255,255,.025),transparent 55%),#111310!important}
+.gate .inside li{border-color:color-mix(in srgb,var(--door) 38%,transparent)!important;color:var(--door)!important}
+.gate .cover{filter:none!important}
+.gate .toggle{color:var(--door)!important}
+.gate .plate i{color:var(--door)!important}
+.gate .port:focus-visible,.gate .toggle:focus-visible{outline:2px solid #c5dc83;outline-offset:4px}
+/* Reduce saturation/brightness in the skill illustrations without hiding information */
+.gate .scene{opacity:.86;filter:saturate(.62)}
+.gate .scene svg{filter:none!important}
+.gate .scene svg text{fill:#e8e8df!important}
+/* Flip card: dark matte surface with readable ivory text and muted sage accent */
+#approach .card-scene{filter:none!important}
+#approach .back{background:linear-gradient(145deg,#1b2018,#121610)!important;color:#f1f0e9!important;border:1px solid rgba(197,220,131,.32)!important}
+#approach .back h3{color:#f1f0e9!important;font-size:clamp(29px,3vw,36px)!important;letter-spacing:-.035em}
+#approach .back ul{margin-top:24px}
+#approach .back li{border-top:1px solid rgba(241,240,233,.16)!important;padding:15px 0!important}
+#approach .back strong{color:#c5dc83!important;font-weight:650!important}
+#approach .back li span{color:#d0d1c8!important;opacity:1!important;font-size:14px!important;line-height:1.55!important;margin-top:5px}
+#approach .front{background:radial-gradient(ellipse at 75% 20%,rgba(197,220,131,.10),transparent 48%),linear-gradient(150deg,#1a1d18,#10120f)!important}
+#approach .front svg{opacity:.58;filter:saturate(.55)}
+#approach .front .creed{color:#f1f0e9!important}
+#approach .card{filter:none!important}
+#approach .ability>div>p{color:#b9bab1}
+#approach .no-flip-hint{color:#aeb0a5}
+/* Keep surrounding sections quiet; let content, not gradients, lead */
+#about,#experience,.contact{background-color:#090a09!important;background-image:none!important}
+.contact{border-top-color:rgba(241,240,233,.13)!important}
+.portal{opacity:.25!important}
+@media(max-width:700px){
+ .gates{gap:16px}
+ .gate .port{box-shadow:0 16px 36px -28px rgba(0,0,0,.9)!important}
+ #approach .back li{padding:12px 0!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .gate .scene{filter:none}
+}
+
 </style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

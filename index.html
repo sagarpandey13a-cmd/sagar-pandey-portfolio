@@ -448,7 +448,32 @@ body{background:#080812}
 .contact{background:radial-gradient(ellipse at 50% 90%,#9b5cff33,transparent 60%),#080812}
 @media(prefers-reduced-motion:reduce){.hero::after{display:none}}
 </style>
-</head>
+<style id="v3-hero-rebuild">
+.hero{background:radial-gradient(ellipse at 77% 40%,#6820ad 0%,#301359 22%,transparent 52%),radial-gradient(ellipse at 90% 85%,#006b78 0%,transparent 42%),#080812;min-height:100svh;overflow:hidden}
+.hero::before{background:radial-gradient(ellipse at 50% 55%,#ff3cac66,transparent 60%);right:0;top:0;width:65%;height:100%}
+.hero::after{z-index:0;opacity:.45;background:repeating-linear-gradient(90deg,transparent 0 79px,#9b5cff22 80px),repeating-linear-gradient(0deg,transparent 0 79px,#00e5ff19 80px);mask-image:linear-gradient(90deg,transparent 25%,#000);pointer-events:none}
+.hero-grid{position:relative;z-index:2;grid-template-columns:minmax(0,1fr) minmax(0,.9fr)}
+.hero-watermark{position:absolute;right:-.06em;top:3%;font:900 clamp(230px,45vw,700px)/1 Arial,sans-serif;color:transparent;-webkit-text-stroke:1px #b88aff55;pointer-events:none;z-index:0}
+.v3-kicker{font:700 12px/1.4 monospace;letter-spacing:.18em;color:#00e5ff;margin:0 0 22px}
+.hero .status{color:#fff;border:1px solid #c6ff0066;border-radius:40px;padding:9px 16px;background:#151e15;margin-bottom:20px}
+.hero h1{background:none;color:white;letter-spacing:-.065em;line-height:.82;font-size:clamp(68px,10vw,160px)}
+.hero h1 .hi{font-size:.34em;letter-spacing:0;color:#fff;text-shadow:none;margin-bottom:.28em}
+.hero h1 .v3-name{background:linear-gradient(120deg,#fff 5%,#e1b8ff 38%,#00e5ff 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.v3-tag{font-size:clamp(20px,2.3vw,34px);font-weight:600;color:#ff8bd0;margin:25px 0 0;line-height:1.2}
+.hero .lede{margin:16px 0 25px;color:#e0d8ed}
+.stage{position:relative;max-width:500px;isolation:isolate}
+.v3-halo{position:absolute;inset:-12%;border-radius:50%;background:conic-gradient(from 30deg,#00e5ff,#9b5cff,#ff3cac,#9b5cff,#00e5ff);filter:blur(38px);opacity:.58;z-index:-1;pointer-events:none}
+.hero .arch{border:2px solid #d9b5ff;border-radius:48% 48% 24px 24px;box-shadow:0 0 25px #9b5cff,0 0 75px #ff3cac66,25px 25px 80px #00e5ff66}
+.hero .frame{border:2px solid #00e5ff99;inset:-15px;transform:translateZ(-30px) rotate(5deg)}
+.hero .orbit{top:51%;transform:translateZ(50px) rotate(-20deg)}
+.hero .orbit ellipse{stroke:#00e5ff;stroke-width:2;filter:drop-shadow(0 0 5px #00e5ff)}
+.v3-float{position:absolute;z-index:3;display:grid;place-items:center;width:56px;height:56px;border:1px solid #00e5ff;border-radius:16px;background:#17102dcc;box-shadow:0 0 25px #00e5ff66;color:#00e5ff;font-size:30px;pointer-events:none;animation:v3float 4s ease-in-out infinite}
+.v3-f1{left:-8%;top:15%}.v3-f2{right:-6%;bottom:18%;color:#ff3cac;border-color:#ff3cac;animation-delay:-2s}
+@keyframes v3float{50%{transform:translateY(-12px) rotate(8deg)}}
+.hero .btn.solid{background:linear-gradient(100deg,#c6ff00,#00e5ff);color:#080812;border:0;box-shadow:0 0 25px #00e5ff55}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero h1{font-size:clamp(68px,18vw,110px)}.stage{max-width:340px;margin:30px auto 0;width:85%}.hero-watermark{top:30%}.hero{padding-bottom:45px}.v3-float{width:42px;height:42px;font-size:22px}}
+@media(prefers-reduced-motion:reduce){.v3-float{animation:none}}
+</style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
@@ -470,17 +495,17 @@ body{background:#080812}
 
 <main id="main">
   <section class="hero" id="home">
-    <div class="wrap hero-grid">
+    <div class="hero-watermark" aria-hidden="true">SP</div><div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="status">Open to business development and marketing opportunities</p>
-        <h1><span class="hi">Hi, I'm Sagar.</span> I turn connections into opportunities.</h1>
+        <p class="status">Available for opportunities</p><p class="v3-kicker">01 / BUSINESS DEVELOPMENT &amp; MARKETING</p>
+        <h1><span class="hi">Hi, I’m</span><span class="v3-name">Sagar<br>Pandey.</span></h1><p class="v3-tag">I turn connections into opportunities.</p>
         <p class="lede">I build meaningful business connections, discover opportunities and support growth through strategic outreach, lead generation and client-focused marketing.</p>
         <div class="actions">
           <a class="btn solid" href="#contact">Start a conversation</a>
           <a class="btn" href="#experience">See my journey</a>
         </div>
       </div>
-      <div class="stage">
+      <div class="stage"><div class="v3-halo" aria-hidden="true"></div><div class="v3-float v3-f1" aria-hidden="true">✦</div><div class="v3-float v3-f2" aria-hidden="true">↗</div>
         <div class="tilt">
           <div class="frame" aria-hidden="true"></div>
           <div class="arch">

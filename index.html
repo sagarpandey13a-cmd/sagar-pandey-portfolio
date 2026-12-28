@@ -591,6 +591,81 @@ footer a{color:var(--paper)}
  .port,.btn,.gate,.menu a{transition:none!important}
 }
 
+
+
+/* Colour refinement only — preserve v5 layout, dimensions and door mechanics */
+:root{
+ --ink:#090a09;--paper:#edeDE5;--muted:#aaa99f;--line:rgba(237,237,229,.14);
+ --lime:#c5dc83;--accent:#c5dc83;
+}
+body{
+ background:
+  radial-gradient(ellipse at 78% 8%,rgba(197,220,131,.045),transparent 29rem),
+  radial-gradient(ellipse at 8% 42%,rgba(255,255,255,.018),transparent 34rem),var(--ink)!important;
+ color:var(--paper)!important;
+}
+body::before{opacity:.11!important}
+::selection{background:#c5dc83;color:#10120c}
+header.scrolled{background:rgba(9,10,9,.86)!important}
+.menu a:hover,.menu a[aria-current=true]{color:#c5dc83!important}
+h1 .hi,.brand::first-letter,.traits strong,.role{color:#c5dc83!important}
+.status{border-color:rgba(197,220,131,.32)!important;background:rgba(197,220,131,.07)!important}
+.status i{background:#c5dc83!important;box-shadow:0 0 8px rgba(197,220,131,.35)!important}
+.orbit ellipse{stroke:rgba(197,220,131,.32)!important;filter:none!important}
+.arch{border-color:rgba(237,237,229,.2)!important}
+.arch::before{border-color:rgba(197,220,131,.18)!important}
+.btn.solid,.toggle{background:#c5dc83!important;border-color:#c5dc83!important;color:#11140d!important;box-shadow:none!important}
+.btn.solid:hover,.toggle:hover{background:#d2e69b!important;box-shadow:0 8px 24px rgba(197,220,131,.1)!important}
+.btn:hover{border-color:#c5dc83!important;background:rgba(197,220,131,.07)!important}
+.head p,.about p,.ability>div>p,.contact> .wrap>p{color:#b5b5aa!important}
+
+/* Four signature doors: retain exact size, grid, artwork placement and interactions */
+.gates{gap:18px!important}
+.gate{--c:#b9cf86!important}
+.g1{--c:#b9cf86!important}
+.g2{--c:#a99bc9!important}
+.g3{--c:#bd9484!important}
+.g4{--c:#91b2a5!important}
+.port{
+ background:linear-gradient(145deg,#191c17,#11130f 78%)!important;
+ border-color:rgba(237,237,229,.17)!important;
+ box-shadow:0 24px 70px -48px rgba(0,0,0,.9)!important;
+}
+.gate:hover .port{
+ border-color:color-mix(in srgb,var(--c) 48%,rgba(237,237,229,.18))!important;
+ box-shadow:0 26px 76px -48px rgba(0,0,0,.92),0 8px 26px -22px color-mix(in srgb,var(--c) 36%,transparent)!important;
+}
+.inside{
+ background:radial-gradient(90% 60% at 50% 12%,color-mix(in srgb,var(--c) 10%,transparent),transparent 75%),#151812!important;
+}
+.plate i,.inside li{color:var(--c)!important}
+.inside li{border-color:color-mix(in srgb,var(--c) 38%,rgba(237,237,229,.12))!important}
+.toggle{background:var(--c)!important;border-color:var(--c)!important;color:#11140d!important}
+.g1 .vault,.g1 .half{background-color:#242b1e!important}
+.g2 .vault{background:linear-gradient(135deg,#302b3b,#17151e 78%)!important}
+.g3 .shutter{background:repeating-linear-gradient(#33382a 0 2px,#252a20 2px 22px,#171a14 22px 26px)!important}
+.g3 .neon{
+ border-color:#d6c2a8!important;color:#ead9c4!important;
+ text-shadow:0 0 9px rgba(189,148,132,.22)!important;
+ box-shadow:0 0 12px rgba(189,148,132,.12),inset 0 0 16px rgba(189,148,132,.06)!important;
+}
+.g4 .slate{background:linear-gradient(160deg,#28352e,#141b17 78%)!important}
+.swatch{filter:saturate(.72)!important;opacity:.78!important}
+.swatch[aria-pressed=true]{filter:saturate(.9)!important;opacity:1!important}
+.keys i.got{background:#c5dc83!important;border-color:#c5dc83!important;box-shadow:0 0 12px rgba(197,220,131,.18)!important}
+.keys i:nth-child(n){--k:#c5dc83}
+.timeline{border-color:rgba(237,237,229,.15)!important}
+.timeline::before{background:rgba(237,237,229,.14)!important}
+.timeline::after{background:#c5dc83!important}
+.marker{border-color:#c5dc83!important;box-shadow:0 0 0 6px rgba(197,220,131,.045)!important}
+.role{color:#c5dc83!important}
+.card{border-color:rgba(237,237,229,.2)!important}
+.card .front{background:radial-gradient(circle at 80% 10%,rgba(197,220,131,.09),transparent 45%),#12150f!important}
+.front .who span,.back strong{color:#c5dc83!important}
+.back{background:#191c16!important}
+.contact{background:radial-gradient(ellipse at 50% 0,rgba(197,220,131,.045),transparent 55%)!important}
+.contact h2 span:first-child{color:#999b8f!important}
+
 </style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

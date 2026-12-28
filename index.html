@@ -757,29 +757,29 @@ html{scroll-behavior:smooth}
 </style>
 
 <style id="about-spacing-and-flip-card-contrast">
-/* The About section had large padding on BOTH the section and its inner grid. */
+/* About section: remove the duplicate top spacing without changing its layout. */
 #about.section{
   padding-top:clamp(42px,5vw,64px)!important;
 }
 #about .about{
   padding-top:0!important;
 }
-/* Make the reverse of the flip card light, with dark high-contrast text. */
+/* Muted sage reverse side: softer than white, with clear dark text. */
 #approach .card .back{
-  background:#e8e8dc!important;
-  color:#171a13!important;
+  background:linear-gradient(145deg,#b9c2a6 0%,#aeb99a 100%)!important;
+  color:#20251b!important;
 }
 #approach .card .back h3{
-  color:#171a13!important;
+  color:#20251b!important;
 }
 #approach .card .back li{
-  border-color:rgba(23,26,19,.22)!important;
+  border-color:rgba(32,37,27,.24)!important;
 }
 #approach .card .back li strong{
-  color:#303b20!important;
+  color:#34412a!important;
 }
 #approach .card .back li span{
-  color:#34372f!important;
+  color:#343b30!important;
   opacity:1!important;
 }
 @media(max-width:600px){

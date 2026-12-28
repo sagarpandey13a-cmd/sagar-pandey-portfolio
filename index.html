@@ -633,6 +633,85 @@ footer a{color:var(--paper)}
  .v3-f1{left:-10%}.v3-f2{right:-10%}
 }
 
+
+/* Calm luxury system — readability first, accents second */
+:root{
+ --lime:#c2d69a;
+ --violet:#a99fbe;
+ --paper:#eeeDE6;
+ --muted:#aaa99f;
+ --line:rgba(238,237,230,.14);
+}
+html{background:#090a09}
+body{background:#090a09;color:#eeede6}
+.hero::before{opacity:.35}
+.hero .arch{box-shadow:0 28px 70px -38px rgba(0,0,0,.95),0 0 0 1px rgba(238,237,230,.05);border-color:rgba(238,237,230,.18)}
+.hero .frame{border-color:rgba(194,214,154,.16)}
+.hero .orbit ellipse{stroke:rgba(194,214,154,.28);filter:none}
+.hero .orbit circle{fill:#c2d69a;filter:none}
+.v3-halo{opacity:.16;filter:blur(68px)}
+.v3-float{border-color:rgba(194,214,154,.28);color:#c2d69a;box-shadow:0 6px 20px rgba(0,0,0,.24);background:rgba(17,18,16,.86)}
+.v3-f2{color:#c2d69a;border-color:rgba(194,214,154,.28)}
+.v3-kicker{color:#c2d69a}
+.v3-tag{color:#d8d8ce}
+.hero .btn.solid{background:#c2d69a;color:#141710;box-shadow:none}
+.hero .btn.solid:hover{background:#d4e2b7}
+.hero-watermark{-webkit-text-stroke-color:rgba(194,214,154,.045)}
+/* Skills: retain distinct identities, remove the neon effect */
+.g1{--c:#a9b88b}
+.g2{--c:#aaa0bd}
+.g3{--c:#c49d8d}
+.g4{--c:#8eafa4}
+.port{
+ border-color:color-mix(in srgb,var(--c) 30%,rgba(238,237,230,.1));
+ box-shadow:0 24px 56px -38px rgba(0,0,0,.9),0 0 26px -22px color-mix(in srgb,var(--c) 34%,transparent);
+ background:#10110f;
+}
+.inside{
+ background:radial-gradient(90% 55% at 50% 12%,color-mix(in srgb,var(--c) 10%,transparent),transparent 76%),#10110f;
+}
+.inside li{color:#d2d2c8;border-color:color-mix(in srgb,var(--c) 35%,rgba(238,237,230,.15))}
+.inside h3{color:#f0efe8}
+.inside>p{color:#b8b8ae}
+.plate i{color:#d0d8bd}
+.toggle{background:#c2d69a;color:#171a13;box-shadow:none}
+.toggle:hover{background:#d5e1bd}
+.half.l{background:linear-gradient(100deg,#343c2b,#1c211a)}
+.half.r{background:linear-gradient(260deg,#353044,#1d1b25)}
+.half::before{border-color:rgba(238,237,230,.11);box-shadow:inset 0 0 30px rgba(0,0,0,.25)}
+.half::after{background:linear-gradient(#d8d8d0,#77786f);box-shadow:none}
+.half svg{filter:saturate(.62);opacity:.82}
+.g1 .half svg{stroke:#a9b88b}
+.g2 .scene svg{filter:saturate(.65)}
+.g3 .scene svg{filter:saturate(.68)}
+.g4 .scene svg{filter:saturate(.68)}
+/* Flip card: solid dark surface with unmistakable text contrast */
+.card-scene{filter:none}
+.card{filter:none}
+.side{box-shadow:0 24px 55px -34px rgba(0,0,0,.9)}
+.front{border-color:rgba(238,237,230,.17);background:radial-gradient(90% 60% at 80% 20%,rgba(169,159,190,.13),transparent 72%),linear-gradient(150deg,#1b1c1a,#10110f)}
+.front svg circle{stroke:#a9b88b}
+.front svg circle:nth-child(2){stroke:#a99fbe}
+.front svg circle:nth-child(3){stroke:#b9b8ad;stroke-opacity:.32}
+.front svg circle:last-child{fill:#c2d69a}
+.back{
+ background:linear-gradient(145deg,#20231d,#171a16);
+ color:#eeede6;
+ border:1px solid rgba(194,214,154,.26);
+}
+.back h3{color:#f1f0e9;font-size:clamp(28px,3vw,36px);line-height:1.1;margin:0 0 18px}
+.back li{border-top:1px solid rgba(238,237,230,.16);padding:clamp(11px,1.3vw,15px) 0}
+.back strong{color:#d4e2b7;font-size:clamp(16px,1.55vw,19px);line-height:1.3}
+.back li span{color:#c4c4ba;opacity:1;font-size:14px;line-height:1.5;margin-top:4px}
+.back ul{margin-top:auto}
+.ability>div>p{color:#b9b9af}
+#flip{border-color:rgba(238,237,230,.25)}
+/* Softer section transitions and contact glow */
+.portal{background:radial-gradient(closest-side,rgba(194,214,154,.075),rgba(169,159,190,.045) 55%,transparent)}
+@media(prefers-reduced-motion:reduce){
+ .v3-float{animation:none}
+}
+
 </style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

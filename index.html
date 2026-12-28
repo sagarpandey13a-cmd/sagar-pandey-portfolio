@@ -908,13 +908,24 @@ html{scroll-behavior:smooth}
   .gate.open .port::after,.card-scene:hover .card .side::after{animation:none!important}
 }
 
-/* About section: align both text columns to the same top edge. */
+/* About section: align the two text columns and each trait row cleanly. */
+#about .about{
+  align-items:start!important;
+}
 #about .intro,
 #about .traits{
-  align-self:start;
+  align-self:start!important;
+  margin-top:0!important;
 }
 #about .traits{
-  margin-top:0!important;
+  padding-top:0!important;
+}
+#about .traits li{
+  align-items:start!important;
+}
+#about .traits li strong,
+#about .traits li span{
+  align-self:start!important;
 }
 </style>
 </head>

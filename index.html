@@ -772,6 +772,178 @@ body{background:#090a09;color:var(--paper)}
  .gate .scene{filter:none}
 }
 
+
+/* -------------------------------------------------------
+   EDITORIAL REDESIGN — calm, legible, content-first
+   ------------------------------------------------------- */
+:root{
+ --ink:#10110f;--paper:#f0efe8;--muted:#b8b8ae;--line:rgba(240,239,232,.15);
+ --lime:#b9c995;--accent:#b9c995;--violet:#b9b4c8;
+}
+html{background:#10110f;scroll-behavior:smooth}
+body{background:#10110f;color:var(--paper);font-family:var(--sans)}
+::selection{background:#c8d3ae;color:#171913}
+header,header.scrolled{background:rgba(16,17,15,.94);border-bottom:1px solid rgba(240,239,232,.13);backdrop-filter:blur(16px)}
+.brand{font-family:var(--sans);font-weight:750;letter-spacing:-.055em;font-size:23px}
+.brand::first-letter{color:#b9c995}
+.menu{gap:clamp(18px,3vw,38px);font-size:12px;letter-spacing:.11em;text-transform:uppercase}
+.menu a{color:#b8b8ae}
+.menu a::after{background:#b9c995}
+.btn{border-radius:6px;min-height:50px;padding:0 22px;font-size:13px;letter-spacing:.015em}
+.btn.solid,.hero .btn.solid,.contact .btn.solid{background:#c5d0ad!important;color:#171a13!important;border:1px solid #c5d0ad!important;box-shadow:none!important}
+.btn:not(.solid){border-color:rgba(240,239,232,.25);color:var(--paper)}
+.btn:hover{transform:translateY(-2px);border-color:#c5d0ad}
+/* Hero: strong editorial split, no decorative neon */
+.hero{min-height:min(920px,100svh);padding:calc(var(--nav) + 76px) 0 100px;background:#10110f!important;overflow:hidden}
+.hero::before{width:45%;height:80%;right:0;top:10%;background:radial-gradient(ellipse,rgba(185,201,149,.075),transparent 70%)!important}
+.hero::after{display:none!important}
+.hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(320px,.8fr);gap:clamp(48px,9vw,140px);max-width:1280px}
+.hero-copy{max-width:680px}
+.hero .status{font-size:12px;letter-spacing:.04em;color:#c7c8be;margin-bottom:34px}
+.hero .status::before{background:#b9c995;box-shadow:0 0 0 4px rgba(185,201,149,.13)}
+.v3-kicker{font-size:10px;letter-spacing:.2em;color:#b9c995!important;margin-bottom:24px}
+.hero h1{font-size:clamp(72px,9vw,132px);line-height:.86;letter-spacing:-.085em;font-weight:750}
+.hero h1 .hi{font-size:.28em;letter-spacing:-.02em;color:#b8b8ae;margin-bottom:18px}
+.hero h1 .v3-name{background:none!important;color:#f0efe8!important;-webkit-text-fill-color:#f0efe8}
+.v3-tag{font-size:clamp(19px,2.1vw,27px);font-weight:500;color:#c5d0ad!important;letter-spacing:-.035em;margin-top:30px}
+.hero .lede{max-width:48ch;color:#b8b8ae!important;font-size:16px;line-height:1.8;margin:18px 0 30px}
+.hero .actions{gap:12px}
+.hero .stage{max-width:420px;width:100%}
+.hero .tilt{aspect-ratio:4/5;transform:none!important}
+.hero .arch{border-radius:46% 46% 8px 8px!important;border:1px solid rgba(240,239,232,.2)!important;box-shadow:0 28px 70px -42px #000!important}
+.hero .arch img{object-position:50% 25%;filter:saturate(.72) contrast(1.03)}
+.hero .arch::after{background:linear-gradient(to top,rgba(16,17,15,.35),transparent 28%)!important}
+.hero .frame{inset:-14px!important;border:1px solid rgba(185,201,149,.24)!important;box-shadow:none!important;transform:translateZ(-20px)!important}
+.hero .orbit{opacity:.32;top:52%;transform:translateZ(-25px) rotate(-14deg)!important}
+.hero .orbit ellipse{stroke:#c5d0ad!important;filter:none!important;stroke-width:1!important}
+.hero .orbit circle{fill:#c5d0ad!important}
+.hero .v3-halo{background:radial-gradient(ellipse,rgba(185,201,149,.12),transparent 68%)!important;filter:blur(55px)!important;opacity:.55!important}
+.hero .v3-float{display:none!important}
+.hero-watermark{font-size:clamp(180px,34vw,500px)!important;right:-.02em!important;top:12%!important;-webkit-text-stroke:1px rgba(240,239,232,.035)!important}
+/* Sections: consistent editorial rhythm */
+.section{padding:clamp(86px,10vw,140px) 0 0}
+.head{grid-template-columns:minmax(0,1.1fr) minmax(260px,.7fr);gap:40px;margin-bottom:46px}
+.head h2,.about h2,.ability h2{font-size:clamp(38px,5.2vw,70px);line-height:.98;letter-spacing:-.065em;max-width:13ch}
+.head p{font-size:15px;line-height:1.75;color:#b8b8ae;max-width:42ch}
+#about{background:none!important}
+.about{gap:clamp(38px,8vw,120px)}
+.about .statement{font-family:var(--sans);font-weight:550;font-size:clamp(25px,3vw,38px);line-height:1.22;letter-spacing:-.045em}
+.about .body{color:#b8b8ae;line-height:1.8;font-size:15px}
+.traits{border-color:var(--line);margin-top:38px}
+.traits li{padding:17px 0}
+.traits strong{font-family:var(--sans);font-size:19px;font-weight:650;letter-spacing:-.025em}
+.traits span{color:#b8b8ae;line-height:1.6}
+/* Skills become useful capability panels, not glowing doors */
+#skills .gates{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#skills .gate{transform:none!important;opacity:1!important}
+#skills .port{
+ height:auto!important;min-height:0!important;overflow:hidden;border-radius:8px!important;
+ background:#171915!important;border:1px solid rgba(240,239,232,.13)!important;
+ box-shadow:none!important;cursor:default!important;perspective:none!important;
+}
+#skills .inside{
+ position:relative!important;inset:auto!important;min-height:430px;
+ display:flex!important;flex-direction:column;padding:26px 28px 78px!important;
+ background:linear-gradient(145deg,rgba(255,255,255,.025),transparent 48%),#171915!important;
+}
+#skills .scene{height:150px;min-height:150px;flex:0 0 150px;max-width:100%;opacity:.8;filter:saturate(.28)!important}
+#skills .scene svg{overflow:visible}
+#skills .scene svg text{fill:#d9dbd0!important;font-size:11px}
+#skills .inside h3{font-size:25px;letter-spacing:-.045em;line-height:1.1;margin:20px 0 8px;color:#f0efe8}
+#skills .inside>p{font-size:14px;line-height:1.7;color:#b8b8ae;max-width:48ch}
+#skills .inside ul{gap:7px;margin-top:16px}
+#skills .inside li{font-size:11px;letter-spacing:.015em;padding:6px 10px;border:1px solid rgba(240,239,232,.16)!important;color:#d4d6ca!important;background:rgba(255,255,255,.025);border-radius:4px}
+#skills .cover{display:none!important}
+#skills .toggle{
+ position:absolute!important;right:24px!important;bottom:22px!important;left:auto!important;top:auto!important;
+ min-height:34px!important;padding:0 12px!important;border-radius:4px!important;
+ background:transparent!important;color:#c5d0ad!important;border:1px solid rgba(197,208,173,.38)!important;
+ font-size:11px!important;font-weight:600!important;box-shadow:none!important;
+}
+#skills .gate.open .inside{background:#1b1e17!important}
+#skills .gate.open .toggle{background:#c5d0ad!important;color:#171a13!important}
+#skills .play{color:#c3c4ba;gap:7px;margin-top:12px}
+#skills .play button:not(.swatch){min-height:32px;padding:0 10px;border-radius:4px;border:1px solid rgba(197,208,173,.38)!important;color:#e2e3da!important;background:transparent!important;font-size:11px}
+#skills .play button[aria-pressed=true]:not(.swatch){background:#c5d0ad!important;color:#171a13!important}
+#skills .play p{color:#d5d6cc;font-size:12px;min-height:2em}
+#skills .play input{accent-color:#b9c995}
+#skills .swatch{width:25px;height:25px;box-shadow:0 0 0 1px rgba(240,239,232,.2);border:2px solid #171915}
+#skills .swatch[aria-pressed=true]{box-shadow:0 0 0 2px #c5d0ad}
+#skills .master{margin-top:34px}
+#skills .keys{gap:10px}
+#skills .keys i{width:24px;height:32px;border-radius:4px;border-color:rgba(240,239,232,.18)}
+#skills .keys i.got{background:#b9c995;border-color:#b9c995;box-shadow:none;translate:0 -3px}
+#skills .keys b{font-size:13px;color:#b8b8ae}
+#skills .vip-in{background:#1b1e17!important;border:1px solid rgba(197,208,173,.3);border-radius:8px}
+#skills .vip-in h3{color:#f0efe8;font-size:28px;padding:36px 20px 22px}
+#skills .gold{display:none!important}
+/* Experience: clean timeline, no glowing milestones */
+#experience{background:none!important}
+.timeline::after{background:#b9c995!important}
+.entry{padding-left:78px;gap:20px 48px}
+.marker{width:42px;height:52px;border-radius:5px;background:#171915;border-color:rgba(240,239,232,.18);box-shadow:none!important}
+.marker::after{background:#b9c995!important;width:7px;height:7px}
+.entry h3{font-family:var(--sans);font-size:clamp(32px,4vw,52px);font-weight:650;letter-spacing:-.055em}
+.entry .role{color:#c5d0ad!important;font-size:13px;line-height:1.5}
+.entry p.what{color:#b8b8ae;line-height:1.8;font-size:14px}
+.chips li{border-radius:4px;color:#d1d2c8;font-size:11px;padding:6px 10px}
+/* Approach: solid, legible card — no highlighter-colour back */
+#approach .ability{grid-template-columns:minmax(0,.85fr) minmax(320px,.9fr);gap:clamp(40px,8vw,120px)}
+#approach .ability h2{max-width:12ch}
+#approach .ability>div>p{color:#b8b8ae;line-height:1.8;font-size:15px}
+#approach .card-scene{filter:none!important;max-width:420px}
+#approach .card{aspect-ratio:5/6;cursor:pointer}
+#approach .side{border-radius:8px;padding:30px;background:#1a1d18}
+#approach .front{border:1px solid rgba(240,239,232,.16);background:linear-gradient(145deg,#20231c,#151713)!important}
+#approach .front .who{font-size:11px;letter-spacing:.14em;color:#dfe0d6}
+#approach .front .who span{margin-top:7px;color:#aeb0a4;font-size:12px}
+#approach .front svg{opacity:.22;filter:grayscale(1);inset:8% 0 auto}
+#approach .front svg circle{stroke:#c5d0ad!important}
+#approach .front .creed{font-family:var(--sans);font-size:clamp(42px,5vw,64px);font-weight:650;letter-spacing:-.06em;line-height:.98;color:#f0efe8}
+#approach .back{background:#1a1d18!important;color:#f0efe8!important;border:1px solid rgba(197,208,173,.32)!important;transform:rotateY(180deg)}
+#approach .back h3{font-family:var(--sans);font-size:clamp(26px,3vw,34px);font-weight:650;letter-spacing:-.05em;color:#f0efe8!important}
+#approach .back ul{margin-top:20px}
+#approach .back li{padding:15px 0!important;border-top:1px solid rgba(240,239,232,.15)!important}
+#approach .back strong{font-size:15px!important;color:#c5d0ad!important}
+#approach .back li span{font-size:13px!important;line-height:1.55!important;color:#c7c8be!important;opacity:1!important;margin-top:5px}
+#approach #flip{margin-top:8px}
+/* Contact: simple, confident close */
+.contact{background:#141612!important;background-image:none!important;border-top:1px solid var(--line);margin-top:120px;padding:100px 0 36px}
+.portal{display:none!important}
+.contact h2{font-size:clamp(46px,7vw,94px);letter-spacing:-.07em;line-height:.95}
+.contact>.wrap>p{color:#b8b8ae;line-height:1.8;font-size:15px}
+.mail a{color:#d8dacd}
+footer{color:#92948a}
+@media(max-width:850px){
+ .hero{padding-top:130px;min-height:auto}
+ .hero-grid{grid-template-columns:1fr;gap:56px}
+ .hero-copy{max-width:680px}
+ .hero .stage{width:min(78%,390px);justify-self:center}
+ .about{grid-template-columns:1fr;gap:32px}
+ .about h2{position:static}
+ #approach .ability{grid-template-columns:1fr;gap:34px}
+ #approach .card-scene{width:min(100%,420px);justify-self:start}
+}
+@media(max-width:620px){
+ .menu{gap:14px}
+ .hero{padding-top:118px;padding-bottom:70px}
+ .hero h1{font-size:clamp(64px,16vw,94px)}
+ .hero .stage{width:82%;max-width:330px}
+ .head{grid-template-columns:1fr;gap:16px}
+ .head h2,.about h2,.ability h2{font-size:clamp(38px,10vw,54px)}
+ #skills .gates{grid-template-columns:1fr;gap:14px}
+ #skills .inside{min-height:400px;padding:22px 22px 72px!important}
+ #skills .scene{height:125px;min-height:125px;flex-basis:125px}
+ .entry{padding-left:58px;grid-template-columns:1fr;gap:14px}
+ .marker{width:38px;height:46px}
+ #approach .card{aspect-ratio:5/6}
+ .contact{padding-top:76px}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero .tilt{transform:none!important}
+ #skills .gate,.btn{transition:none!important}
+}
+
 </style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -844,8 +1016,8 @@ body{background:#090a09;color:var(--paper)}
   <section class="section" id="skills" aria-labelledby="skills-title">
     <div class="wrap">
       <div class="head">
-        <h2 id="skills-title">Four doors into my work.</h2>
-        <p>Each skill has its own way in. Open one.</p>
+        <h2 id="skills-title">What I can bring to your team.</h2>
+        <p>Four practical areas where I can contribute — from finding prospects to delivering the final creative.</p>
       </div>
       <div class="gates">
         <article class="gate g1 reveal">
@@ -951,8 +1123,8 @@ body{background:#090a09;color:var(--paper)}
   <section class="section" id="approach" aria-labelledby="app-title">
     <div class="wrap ability">
       <div>
-        <h2 id="app-title">How I work, on one card.</h2>
-        <p>The front is what I care about. The back is what I can do for your team.</p>
+        <h2 id="app-title">Useful work. Clear communication.</h2>
+        <p>I focus on understanding the brief, keeping people informed and following through on the details.</p>
         <button class="btn" type="button" id="flip" aria-pressed="false" aria-controls="card">Flip the card</button>
       </div>
       <div class="card-scene reveal">

@@ -163,6 +163,27 @@ h1 .hi{font-size:.56em;color:var(--muted);margin-bottom:.3em}
 .no-flip-hint{font-size:13px}
 
 
+
+/* project enquiry form */
+.enquiry{max-width:760px;margin:52px auto 0;padding:clamp(22px,4vw,38px);text-align:left;border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.035);backdrop-filter:blur(14px)}
+.enquiry h3{font-family:var(--serif);font-size:clamp(30px,4vw,44px);margin:0 0 8px}
+.enquiry .form-intro{margin:0 0 28px;color:var(--muted);text-align:left}
+.enquiry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.enquiry-field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.enquiry-field.full,.enquiry-services{grid-column:1/-1}
+.enquiry-field label,.enquiry-services legend{font-size:13px;color:var(--muted);letter-spacing:.04em}
+.enquiry-field input,.enquiry-field select,.enquiry-field textarea{width:100%;min-height:48px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#101014;color:var(--text);font:inherit;outline:none}
+.enquiry-field textarea{min-height:112px;resize:vertical}
+.enquiry-field input:focus,.enquiry-field select:focus,.enquiry-field textarea:focus{border-color:var(--lime);box-shadow:0 0 0 3px rgba(200,255,61,.1)}
+.enquiry-services{border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.enquiry-services legend{margin-bottom:12px}
+.service-option{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--line);border-radius:12px;color:var(--text);font-size:14px;cursor:pointer}
+.service-option input{accent-color:var(--lime);width:17px;height:17px;flex:0 0 auto}
+.enquiry-submit{margin-top:22px;width:100%;min-height:52px;border:0;border-radius:99px;background:var(--lime);color:#09090b;font:inherit;font-weight:700;cursor:pointer}
+.enquiry-submit:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.enquiry-note{font-size:12px;color:var(--muted);text-align:center;margin:12px 0 0}
+@media(max-width:600px){.enquiry-grid,.enquiry-services{grid-template-columns:1fr}.enquiry{padding:20px;margin-top:36px}}
+
 .contact{position:relative;margin-top:clamp(110px,14vw,200px);padding:clamp(90px,11vw,160px) 0 40px;border-top:1px solid var(--line);overflow:hidden;isolation:isolate;text-align:center}
 .portal{position:absolute;z-index:-1;left:50%;bottom:0;width:min(1000px,120%);aspect-ratio:1;transform:translate(-50%,42%);border-radius:50%;background:radial-gradient(closest-side,rgba(200,255,61,.16),rgba(155,135,245,.12) 55%,transparent)}
 .portal::before,.portal::after{content:"";position:absolute;inset:14%;border:1px solid var(--line);border-radius:50%}
@@ -1147,7 +1168,36 @@ html{scroll-behavior:smooth}
         <p class="status">Available for opportunities</p><p class="v3-kicker">01 / BUSINESS DEVELOPMENT &amp; MARKETING</p>
         <h1><span class="hi">Hi, I’m</span><span class="v3-name">Sagar<br>Pandey.</span></h1><p class="v3-tag">I turn connections into opportunities.</p>
         <p class="lede">I build meaningful business connections, discover opportunities and support growth through strategic outreach, lead generation and client-focused marketing.</p>
-        <div class="actions">
+        <form class="enquiry" id="project-enquiry">
+        <h3>Tell me about your project.</h3>
+        <p class="form-intro">Share a few details and select the services you need. I'll get back to you on WhatsApp.</p>
+        <div class="enquiry-grid">
+          <div class="enquiry-field"><label for="enq-name">Your name *</label><input id="enq-name" name="name" autocomplete="name" required maxlength="80" placeholder="Full name"></div>
+          <div class="enquiry-field"><label for="enq-business">Business / brand name</label><input id="enq-business" name="business" maxlength="100" placeholder="Your company or brand"></div>
+          <div class="enquiry-field"><label for="enq-phone">WhatsApp number *</label><input id="enq-phone" name="phone" type="tel" autocomplete="tel" required maxlength="20" placeholder="+91 98765 43210"></div>
+          <div class="enquiry-field"><label for="enq-email">Email (optional)</label><input id="enq-email" name="email" type="email" autocomplete="email" maxlength="120" placeholder="you@example.com"></div>
+          <fieldset class="enquiry-services">
+            <legend>What services are you looking for? * (Select all that apply)</legend>
+            <label class="service-option"><input type="checkbox" name="services" value="Business growth & strategy">Business growth &amp; strategy</label>
+            <label class="service-option"><input type="checkbox" name="services" value="Business development">Business development</label>
+            <label class="service-option"><input type="checkbox" name="services" value="Lead generation & client outreach">Lead generation &amp; client outreach</label>
+            <label class="service-option"><input type="checkbox" name="services" value="Marketing strategy">Marketing strategy</label>
+            <label class="service-option"><input type="checkbox" name="services" value="Social media management">Social media management</label>
+            <label class="service-option"><input type="checkbox" name="services" value="SEO">SEO</label>
+            <label class="service-option"><input type="checkbox" name="services" value="Meta ads / paid campaigns">Meta ads / paid campaigns</label>
+            <label class="service-option"><input type="checkbox" name="services" value="Video editing & reels">Video editing &amp; reels</label>
+            <label class="service-option"><input type="checkbox" name="services" value="Branding & graphic design">Branding &amp; graphic design</label>
+            <label class="service-option"><input type="checkbox" name="services" value="Website / portfolio">Website / portfolio</label>
+            <label class="service-option"><input type="checkbox" name="services" value="Other / not sure yet">Other / not sure yet</label>
+          </fieldset>
+          <div class="enquiry-field"><label for="enq-budget">Estimated budget</label><select id="enq-budget" name="budget"><option value="">Select (optional)</option><option>Under ₹5,000</option><option>₹5,000 – ₹15,000</option><option>₹15,000 – ₹30,000</option><option>₹30,000 – ₹50,000</option><option>₹50,000+</option><option>Need guidance</option></select></div>
+          <div class="enquiry-field"><label for="enq-timeline">When do you want to start?</label><select id="enq-timeline" name="timeline"><option value="">Select (optional)</option><option>Immediately</option><option>Within 2 weeks</option><option>Within a month</option><option>Just exploring</option></select></div>
+          <div class="enquiry-field full"><label for="enq-details">Tell me about your business and what you need *</label><textarea id="enq-details" name="details" required maxlength="1200" placeholder="What does your business do? What would you like to improve or create?"></textarea></div>
+        </div>
+        <button class="enquiry-submit" type="submit">Send enquiry on WhatsApp ↗</button>
+        <p class="enquiry-note">Your details will be shared with Sagar through WhatsApp when you press Send.</p>
+      </form>
+      <div class="actions">
           <a class="btn solid" href="#contact">Start a conversation</a>
           <a class="btn" href="#experience">See my journey</a>
         </div>
@@ -1522,6 +1572,30 @@ html{scroll-behavior:smooth}
   const toggle = () => setFlip(!card.classList.contains('flipped'));
   flip.addEventListener('click', toggle);
   card.addEventListener('click', toggle);
+
+
+  /* project enquiry -> WhatsApp */
+  const enquiry = $('#project-enquiry');
+  enquiry.addEventListener('submit', e => {
+    e.preventDefault();
+    const data = new FormData(enquiry);
+    const services = data.getAll('services');
+    if (!services.length) { alert('Please select at least one service.'); return; }
+    const message = [
+      'Hi Sagar! I would like to discuss a project.',
+      '',
+      'Name: ' + data.get('name'),
+      'Business: ' + (data.get('business') || 'Not provided'),
+      'WhatsApp: ' + data.get('phone'),
+      'Email: ' + (data.get('email') || 'Not provided'),
+      'Services: ' + services.join(', '),
+      'Budget: ' + (data.get('budget') || 'Not specified'),
+      'Timeline: ' + (data.get('timeline') || 'Not specified'),
+      '',
+      'Project details: ' + data.get('details')
+    ].join('\\n');
+    window.open('https://wa.me/918979293722?text=' + encodeURIComponent(message), '_blank', 'noopener,noreferrer');
+  });
 
   /* copy email */
   const copy = $('#copy');

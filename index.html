@@ -1584,21 +1584,28 @@ html{scroll-behavior:smooth}
   enquiry.addEventListener('submit', e => {
     e.preventDefault();
     const data = new FormData(enquiry);
-    const services = data.getAll('services');
+    const clean = value => String(value || '').replace(/\s+/g, ' ').trim();
+    const services = data.getAll('services').map(clean).filter(Boolean);
     if (!services.length) { alert('Please select at least one service.'); return; }
+
     const message = [
-      'Hi Sagar! I would like to discuss a project.',
+      'NEW PROJECT ENQUIRY',
+      '────────────────────',
+      'Name       : ' + clean(data.get('name')),
+      'Business   : ' + (clean(data.get('business')) || 'Not provided'),
+      'WhatsApp   : ' + clean(data.get('phone')),
+      'Email      : ' + (clean(data.get('email')) || 'Not provided'),
       '',
-      'Name: ' + data.get('name'),
-      'Business: ' + (data.get('business') || 'Not provided'),
-      'WhatsApp: ' + data.get('phone'),
-      'Email: ' + (data.get('email') || 'Not provided'),
-      'Services: ' + services.join(', '),
-      'Budget: ' + (data.get('budget') || 'Not specified'),
-      'Timeline: ' + (data.get('timeline') || 'Not specified'),
+      'SERVICES REQUIRED',
+      ...services.map(service => '• ' + service),
       '',
-      'Project details: ' + data.get('details')
-    ].join('\\n');
+      'Budget     : ' + (clean(data.get('budget')) || 'Not specified'),
+      'Start date : ' + (clean(data.get('timeline')) || 'Not specified'),
+      '',
+      'PROJECT DETAILS',
+      clean(data.get('details'))
+    ].join('\n');
+
     window.open('https://wa.me/918979293722?text=' + encodeURIComponent(message), '_blank', 'noopener,noreferrer');
   });
 
